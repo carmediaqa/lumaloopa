@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">LumaLoop Focus</string>
+    <string name="blocker_description">Pauses the specific apps you select until you complete three daily steps in LumaLoop. It checks app names only and does not read screen content.</string>
+</resources>
