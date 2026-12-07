@@ -1,4 +1,4 @@
-const CACHE = 'lumaloop-static-v1';
+const CACHE = 'lumaloop-static-v2';
 const FILES = ['./','./index.html','./styles.css','./app.js','./config.js','./manifest.webmanifest','./logo.svg','./icon-180.png','./icon-192.png','./icon-512.png'];
 self.addEventListener('install', event => {
   event.waitUntil(caches.open(CACHE).then(cache => cache.addAll(FILES)).then(() => self.skipWaiting()));
