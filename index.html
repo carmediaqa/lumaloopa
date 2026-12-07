@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en" data-theme="frost">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#dce7f3"><meta name="description" content="A playful, private space to build routines and make steady progress.">
+  <meta name="apple-mobile-web-app-capable" content="yes"><meta name="apple-mobile-web-app-title" content="LumaLoop">
+  <link rel="manifest" href="manifest.webmanifest"><link rel="icon" href="logo.svg" type="image/svg+xml"><link rel="apple-touch-icon" href="icon-180.png"><link rel="stylesheet" href="styles.css">
+  <title>LumaLoop — small steps, bright momentum</title>
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar glass" aria-label="Main navigation">
+      <a class="brand" href="#today" data-page="today"><span class="brand-icon">◌</span><span>LumaLoop<small>YOUR NEXT CHAPTER</small></span></a>
+      <div class="nav-label">YOUR JOURNEY</div>
+      <nav class="side-nav">
+        <button data-page="today" class="nav-item active"><span>⌂</span>Today</button>
+        <button data-page="goals" class="nav-item"><span>◎</span>Goals</button>
+        <button data-page="habits" class="nav-item"><span>↻</span>Habits</button>
+        <button data-page="focus" class="nav-item"><span>◷</span>Focus</button>
+        <button data-page="challenges" class="nav-item"><span>✦</span>Challenges</button>
+        <button data-page="workouts" class="nav-item"><span>↗</span>Workouts</button>
+        <button data-page="meals" class="nav-item"><span>◍</span>Meals</button>
+        <button data-page="rewards" class="nav-item"><span>◇</span>Rewards</button>
+        <button data-page="coach" class="nav-item"><span>✳</span>Coach</button>
+        <button data-page="friends" class="nav-item"><span>♧</span>Friends</button>
+        <button data-page="profile" class="nav-item"><span>◉</span>Profile</button>
+      </nav>
+      <div class="sidebar-foot"><span class="avatar" id="avatar-side">L</span><div><b id="sidebar-name">Your space</b><small>Saved in this browser</small></div></div>
+    </aside>
+    <main class="main-content">
+      <header class="topbar">
+        <div class="mobile-brand"><span class="brand-icon">◌</span><b>LumaLoop</b></div>
+        <div class="topbar-spacer"></div>
+        <button class="top-chip" data-page="rewards"><span>◇</span><b id="top-gems">0</b></button>
+        <button class="profile-chip" data-page="profile"><span class="avatar" id="avatar-top">L</span><span id="top-name">Profile</span></button>
+      </header>
+      <div id="app-pages">
+        <section class="page active" id="page-today"></section><section class="page" id="page-goals"></section><section class="page" id="page-habits"></section><section class="page" id="page-focus"></section><section class="page" id="page-challenges"></section><section class="page" id="page-workouts"></section><section class="page" id="page-meals"></section><section class="page" id="page-rewards"></section><section class="page" id="page-coach"></section><section class="page" id="page-friends"></section><section class="page" id="page-profile"></section><section class="page" id="page-explore"></section>
+      </div>
+      <footer class="footer-note">Progress is yours. Rest counts. Your score never defines you.</footer>
+    </main>
+    <nav class="mobile-dock glass" aria-label="Quick navigation">
+      <button data-page="today" class="active"><span>⌂</span>Today</button><button data-page="goals"><span>◎</span>Plan</button><button data-page="focus"><span>◷</span>Focus</button><button data-page="explore"><span>✦</span>More</button><button data-page="profile"><span>◉</span>You</button>
+    </nav>
+  </div>
+  <div id="app-loader" class="app-loader"><div class="loader-mark"><span>◌</span></div><b>LumaLoop</b><small>YOUR NEXT CHAPTER</small></div>
+  <div id="celebration" class="celebration" aria-live="polite"></div>
+  <dialog id="modal" class="glass-modal"><form id="modal-form" method="dialog"><div class="modal-top"><h2 id="modal-title">One small step</h2><button type="button" class="icon-button" data-action="modal-close" aria-label="Close">×</button></div><div id="modal-content"></div><div class="modal-actions" id="modal-actions"><button type="button" class="button secondary-button" data-action="modal-close">Cancel</button><button class="button primary-button" id="modal-submit">Save</button></div></form></dialog>
+  <div id="toast" class="toast" role="status" aria-live="polite"></div>
+  <script src="config.js"></script><script src="app.js" defer></script>
+</body>
+</html>
